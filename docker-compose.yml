@@ -2,7 +2,7 @@ name: myapp
 
 services:
   web:
-    image: cr.yandex/crpc0q1t403pg90k8sln/myapp:1.1.0
+    image: cr.yandex/crpc0q1t403pg90k8sln/my-app:1.0.0
     container_name: web
     restart: unless-stopped
     networks:

@@ -14,8 +14,6 @@ services:
       DB_PASSWORD: ${MYSQL_PASSWORD}
       DB_NAME: ${MYSQL_DATABASE}
       DB_TABLE: ${DB_TABLE:-requests}
-    depends_on:
-      - db
 
   reverse-proxy:
     image: haproxy:2.4
